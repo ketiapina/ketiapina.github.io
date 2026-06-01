@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mi Cuenta | S33N AngeL</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0b0b0b;
+font-family:'Poppins',sans-serif;
+color:white;
+}
+
+header{
+background:#111;
+padding:20px 8%;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:2rem;
+color:#c79a1b;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#c79a1b;
+}
+
+.contenedor{
+
+width:90%;
+max-width:1000px;
+
+margin:80px auto;
+
+text-align:center;
+
+}
+
+.titulo{
+
+font-family:'Cinzel',serif;
+
+font-size:3rem;
+
+color:#c79a1b;
+
+margin-bottom:15px;
+
+}
+
+.subtitulo{
+
+color:#cfcfcf;
+
+margin-bottom:50px;
+
+}
+
+.cajas{
+
+display:flex;
+
+justify-content:center;
+
+gap:50px;
+
+flex-wrap:wrap;
+
+}
+
+.usuario,
+.tatuador{
+
+width:320px;
+
+height:350px;
+
+border-radius:25px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-decoration:none;
+
+transition:.3s;
+
+padding:30px;
+
+}
+
+.usuario{
+
+background:#3a3a3a;
+
+color:white;
+
+}
+
+.usuario:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 0 25px rgba(255,255,255,.15);
+
+}
+
+.tatuador{
+
+background:#d6bc58;
+
+color:black;
+
+}
+
+.tatuador:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 0 25px rgba(214,188,88,.4);
+
+}
+
+.icono{
+
+font-size:5rem;
+
+margin-bottom:20px;
+
+}
+
+.usuario h2,
+.tatuador h2{
+
+font-family:'Cinzel',serif;
+
+font-size:2rem;
+
+margin-bottom:15px;
+
+}
+
+.usuario p,
+.tatuador p{
+
+line-height:1.8;
+
+}
+
+.aviso{
+
+margin-top:50px;
+
+color:#bdbdbd;
+
+font-size:.95rem;
+
+}
+
+@media(max-width:800px){
+
+.cajas{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+S33N AngeL
+</div>
+
+<ul class="nav-links">
+
+<li><a href="perfiles.html">Perfiles</a></li>
+<li><a href="galeria.html">Galería</a></li>
+<li><a href="cotizaciones.html">Cotizaciones</a></li>
+<li><a href="micuenta.html">Mi Cuenta</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<div class="contenedor">
+
+<h1 class="titulo">
+Mi Cuenta
+</h1>
+
+<p class="subtitulo">
+Selecciona cómo deseas registrarte o iniciar sesión.
+</p>
+
+<div class="cajas">
+
+<a href="usuario.html" class="usuario">
+
+<div class="icono">
+✧˚ ༘ 𝜗 ⋆｡˚
+</div>
+
+<h2>
+Usuario
+</h2>
+
+<p>
+Inicia sesión o regístrate hoy!
+</p>
+
+</a>
+
+<a href="tatuador.html" class="tatuador">
+
+<div class="icono">
+⭑｡𖦹°‧
+</div>
+
+<h2>
+Tatuador
+</h2>
+
+<p>
+Regístrate y haz público tus trabajos.
+</p>
+
+</a>
+
+</div>
+
+<p class="aviso">
+* Regístrate según el tipo de cuenta que deseas utilizar.
+</p>
+
+</div>
+
+</body>
+</html>

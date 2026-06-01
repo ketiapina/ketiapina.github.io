@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galería | S33N AngeL</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0b0b0b;
+    color:white;
+    font-family:'Poppins',sans-serif;
+}
+
+header{
+    background:#111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-family:'UnifrakturCook',cursive;
+    font-size:2.2rem;
+    color:#c79a1b;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#c79a1b;
+}
+
+.main-container{
+    display:flex;
+    min-height:100vh;
+}
+
+.sidebar{
+    width:260px;
+    background:#111;
+    padding:40px 20px;
+    border-right:1px solid rgba(255,255,255,.08);
+}
+
+.sidebar h2{
+    font-family:'UnifrakturCook',cursive;
+    color:#c79a1b;
+    margin-bottom:25px;
+    font-size:2rem;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin-bottom:15px;
+}
+
+.sidebar a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    background:#1a1a1a;
+    padding:12px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:#c79a1b;
+}
+
+.gallery-content{
+    flex:1;
+    padding:50px;
+}
+
+.gallery-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.gallery-title h1{
+    font-family:'UnifrakturCook',cursive;
+    color:#c79a1b;
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.gallery-title p{
+    color:#cfcfcf;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.03);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    color:#888;
+}
+
+@media(max-width:900px){
+
+    .main-container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        border-right:none;
+        border-bottom:1px solid rgba(255,255,255,.08);
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+S33N Angel
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Inicio</a></li>
+<li><a href="perfiles.html">Perfiles</a></li>
+<li><a href="cotizaciones.html">Cotizaciones</a></li>
+<li><a href="micuenta.html">Mi Cuenta</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<div class="main-container">
+
+<aside class="sidebar">
+
+<h2>Estilos</h2>
+
+<ul>
+
+<li><a href="blackwork.html">Blackwork</a></li>
+
+<li><a href="fineline.html">Fine Line</a></li>
+
+<li><a href="cybersigilism.html">Cybersigilism</a></li>
+
+<li><a href="gotico.html">Gótico</a></li>
+
+<li><a href="realismo.html">Realismo</a></li>
+
+<li><a href="tradicional.html">Tradicional</a></li>
+
+</ul>
+
+</aside>
+
+<main class="gallery-content">
+
+<div class="gallery-title">
+
+<h1>Galería</h1>
+
+<p>
+Explora diferentes estilos de tatuaje y encuentra el que más se adapte a tu idea.
+</p>
+
+</div>
+
+<div class="gallery-grid">
+
+<img src="img/cybersigilism4.jpeg" alt="Tatuaje">
+
+<img src="img/realismo3.jpeg" alt="Tatuaje">
+
+<img src="img/gotico2.jpeg" alt="Tatuaje">
+
+<img src="img/blackwork.jpeg" alt="Tatuaje">
+
+<img src="img/fineline5.jpeg" alt="Tatuaje">
+
+<img src="img/blackwork5.jpeg" alt="Tatuaje">
+
+<img src="img/cybersigilism7.jpeg" alt="Tatuaje">
+
+<img src="img/blackwork2.jpeg" alt="Tatuaje">
+
+<img src="img/realismo2.jpeg" alt="Tatuaje">
+
+<img src="img/gotico3.jpeg" alt="Tatuaje">
+
+<img src="img/tradicional5.jpeg" alt="Tatuaje">
+
+<img src="img/fineline6.jpeg" alt="Tatuaje">
+
+</div>
+
+</main>
+
+</div>
+
+<footer>
+
+S33N AngeL © 2026
+
+</footer>
+
+</body>
+</html>

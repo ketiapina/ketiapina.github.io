@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cotizaciones | S33N AngeL</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0b0b0b;
+font-family:'Poppins',sans-serif;
+color:white;
+min-height:100vh;
+}
+
+header{
+background:#111;
+border-bottom:1px solid rgba(255,255,255,.08);
+padding:20px 8%;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:2rem;
+color:#c79a1b;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#c79a1b;
+}
+
+.container{
+
+width:90%;
+max-width:900px;
+
+margin:60px auto;
+
+background:#151515;
+
+padding:50px;
+
+border-radius:25px;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:0 0 40px rgba(0,0,0,.4);
+
+}
+
+h1{
+
+font-family:'Cinzel',serif;
+
+font-size:3rem;
+
+text-align:center;
+
+color:#c79a1b;
+
+margin-bottom:15px;
+
+}
+
+.subtitulo{
+
+text-align:center;
+
+color:#cfcfcf;
+
+margin-bottom:40px;
+
+}
+
+label{
+
+display:block;
+
+margin-bottom:10px;
+
+font-size:1.1rem;
+
+}
+
+input{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+border-radius:15px;
+
+background:#222;
+
+color:white;
+
+font-size:1rem;
+
+margin-bottom:25px;
+
+}
+
+.btn{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+border-radius:15px;
+
+background:#c79a1b;
+
+color:white;
+
+font-size:1rem;
+
+font-weight:600;
+
+cursor:pointer;
+
+margin-bottom:20px;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-2px);
+
+}
+
+#listaTatuadores{
+
+display:none;
+
+margin-top:20px;
+
+}
+
+.opcion{
+
+background:#222;
+
+padding:18px;
+
+margin-bottom:12px;
+
+border-radius:15px;
+
+cursor:pointer;
+
+transition:.3s;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.opcion:hover{
+
+background:#303030;
+
+}
+
+.seleccionado{
+
+background:#c79a1b !important;
+
+}
+
+.error{
+
+text-align:center;
+
+margin-top:20px;
+
+color:#ff6b6b;
+
+font-weight:600;
+
+}
+
+.info{
+
+background:#1b1b1b;
+
+padding:20px;
+
+border-radius:15px;
+
+margin-bottom:25px;
+
+color:#d8d8d8;
+
+line-height:1.8;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+S33N AngeL
+</div>
+
+<ul class="nav-links">
+
+<li><a href="perfiles.html">Perfiles</a></li>
+
+<li><a href="galeria.html">Galería</a></li>
+
+<li><a href="cotizaciones.html">Cotizaciones</a></li>
+
+<li><a href="micuenta.html">Mi Cuenta</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<h1>Cotizaciones</h1>
+
+<p class="subtitulo">
+Selecciona tu ciudad y encuentra tatuadores disponibles.
+</p>
+
+<label>Establecer ciudad</label>
+
+<input
+type="text"
+id="ciudad"
+placeholder="Ej. Ciudad Obregón, Sonora">
+
+<button
+class="btn"
+onclick="mostrarTatuadores()">
+
+Tatuadores disponibles
+
+</button>
+
+<div id="listaTatuadores"></div>
+
+<div class="error" id="error"></div>
+
+<button
+class="btn"
+onclick="solicitarInformacion()">
+
+Solicitar información
+
+</button>
+
+</div>
+
+<script>
+
+let tatuadorSeleccionado = "";
+
+function mostrarTatuadores(){
+
+const ciudad =
+document.getElementById("ciudad").value.trim();
+
+const lista =
+document.getElementById("listaTatuadores");
+
+if(ciudad === ""){
+
+lista.innerHTML = `
+
+<div class="opcion" onclick="seleccionar(this,'Pedro Álvarez')">
+Pedro Álvarez
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Xian of the Death')">
+Xian of the Death
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Dr. Lakra')">
+Dr. Lakra
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Laura Anunnaki')">
+Laura Anunnaki
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Xóchitl Herrera')">
+Xóchitl Herrera
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Fraktal')">
+Fraktal
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Juan Maldonado')">
+Juan Maldonado
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Kat Von D')">
+Kat Von D
+</div>
+
+`;
+
+}else{
+
+lista.innerHTML = `
+
+<div class="opcion" onclick="seleccionar(this,'Pedro Álvarez')">
+Pedro Álvarez
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Xian of the Death')">
+Xian of the Death
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Dr. Lakra')">
+Dr. Lakra
+</div>
+
+<div class="opcion" onclick="seleccionar(this,'Laura Anunnaki')">
+Laura Anunnaki
+</div>
+
+`;
+
+}
+
+lista.style.display = "block";
+
+}
+
+function seleccionar(elemento,nombre){
+
+document.querySelectorAll(".opcion").forEach(op=>{
+
+op.classList.remove("seleccionado");
+
+});
+
+elemento.classList.add("seleccionado");
+
+tatuadorSeleccionado = nombre;
+
+}
+
+function solicitarInformacion(){
+
+const ciudad =
+document.getElementById("ciudad").value.trim();
+
+const error =
+document.getElementById("error");
+
+error.innerHTML = "";
+
+if(ciudad === ""){
+
+error.innerHTML =
+"⚠ Debes establecer una ciudad para continuar.";
+
+return;
+
+}
+
+if(tatuadorSeleccionado === ""){
+
+error.innerHTML =
+"⚠ Debes seleccionar un tatuador.";
+
+return;
+
+}
+
+if(tatuadorSeleccionado === "Pedro Álvarez"){
+
+window.location.href = "cotizarpe.html";
+
+}
+
+else if(tatuadorSeleccionado === "Xian of the Death"){
+
+window.location.href = "cotizarxi.html";
+
+}
+
+else if(tatuadorSeleccionado === "Dr. Lakra"){
+
+window.location.href = "cotizardr.html";
+
+}
+
+else if(tatuadorSeleccionado === "Laura Anunnaki"){
+
+window.location.href = "cotizarla.html";
+
+}
+
+else{
+
+error.innerHTML =
+"⚠ Este tatuador aún no tiene perfil disponible.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

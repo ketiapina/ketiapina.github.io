@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gótico | S33N AngeL</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:white;
+font-family:'Poppins',sans-serif;
+color:black;
+}
+
+header{
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #ddd;
+}
+
+.logo{
+font-family:'UnifrakturCook',cursive;
+font-size:2.3rem;
+}
+
+.back-btn{
+text-decoration:none;
+background:black;
+color:white;
+padding:12px 24px;
+border-radius:30px;
+transition:.3s;
+}
+
+.back-btn:hover{
+transform:translateY(-3px);
+}
+
+.hero{
+text-align:center;
+padding:60px 8% 40px;
+}
+
+.hero h1{
+font-family:'UnifrakturCook',cursive;
+font-size:6rem;
+font-weight:normal;
+}
+
+/* COLLAGE GÓTICO */
+
+.collage{
+
+width:85%;
+margin:auto;
+padding-bottom:80px;
+
+display:grid;
+
+grid-template-columns:
+1fr 1.2fr 1fr;
+
+grid-auto-rows:220px;
+
+gap:18px;
+
+}
+
+.collage img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:12px;
+
+transition:.3s;
+
+}
+
+.collage img:hover{
+
+transform:scale(1.03);
+
+}
+
+.centerpiece{
+
+grid-column:2;
+grid-row:1 / span 3;
+
+}
+
+.left-top{
+
+grid-column:1;
+grid-row:1;
+
+}
+
+.left-bottom{
+
+grid-column:1;
+grid-row:2 / span 2;
+
+}
+
+.right-top{
+
+grid-column:3;
+grid-row:1 / span 2;
+
+}
+
+.right-middle{
+
+grid-column:3;
+grid-row:3;
+
+}
+
+.bottom-wide{
+
+grid-column:1 / span 2;
+grid-row:4;
+
+}
+
+.bottom-right{
+
+grid-column:3;
+grid-row:4;
+
+}
+
+.quote{
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-family:'UnifrakturCook',cursive;
+font-size:2rem;
+
+border:2px solid black;
+border-radius:12px;
+
+padding:20px;
+
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.collage{
+grid-template-columns:1fr;
+grid-auto-rows:auto;
+}
+
+.centerpiece,
+.left-top,
+.left-bottom,
+.right-top,
+.right-middle,
+.bottom-wide,
+.bottom-right{
+grid-column:auto;
+grid-row:auto;
+height:300px;
+}
+
+.quote{
+height:180px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+S33N AngeL
+</div>
+
+<a href="galeria.html" class="back-btn">
+← Galería
+</a>
+
+</header>
+
+<section class="hero">
+
+<h1>Gótico</h1>
+
+</section>
+
+<section class="collage">
+
+<img src="img/gotico1.jpeg" class="left-top">
+
+<img src="img/gotico2.jpeg" class="centerpiece">
+
+<img src="img/gotico3.jpeg" class="right-top">
+
+<img src="img/gotico4.jpeg" class="left-bottom">
+
+<img src="img/gotico5.jpeg" class="right-middle">
+
+<img src="img/gotico6.jpeg" class="bottom-wide">
+
+<img src="img/gotico7.jpeg" class="bottom-right">
+
+<div class="quote">
+Memento Mori
+</div>
+
+</section>
+
+</body>
+
+</html>

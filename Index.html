@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>S33N Angel</title>
+
+    <!-- FUENTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#0b0b0b;
+            color:white;
+            font-family:'Poppins', sans-serif;
+            overflow-x:hidden;
+        }
+
+        /* HEADER */
+
+        header{
+            width:100%;
+            position:fixed;
+            top:0;
+            left:0;
+            z-index:1000;
+            background:rgba(0,0,0,0.6);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid rgba(255,255,255,0.08);
+        }
+
+        nav{
+            width:90%;
+            margin:auto;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 0;
+        }
+
+        .logo{
+            font-family:'Cinzel', serif;
+            font-size:2rem;
+            color:white;
+            letter-spacing:3px;
+            font-weight:700;
+        }
+
+        .logo span{
+            color:#c79a1b;
+        }
+
+        .nav-links{
+            display:flex;
+            gap:30px;
+            list-style:none;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            color:white;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#c79a1b;
+        }
+
+        /* HERO */
+
+        .hero{
+            height:100vh;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+            url('https://images.unsplash.com/photo-1542727365-19732a80dcfd?q=80&w=1974&auto=format&fit=crop');
+
+            background-size:cover;
+            background-position:center;
+
+            display:flex;
+            align-items:center;
+            padding:0 8%;
+        }
+
+        .hero-content{
+            max-width:700px;
+        }
+
+        .hero-content h1{
+            font-size:5rem;
+            line-height:1.1;
+            margin-bottom:20px;
+            font-family:'Cinzel', serif;
+        }
+
+        .hero-content h1 span{
+            color:#c79a1b;
+        }
+
+        .hero-content p{
+            color:#d4d4d4;
+            line-height:1.9;
+            margin-bottom:35px;
+            font-size:1.1rem;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:15px 35px;
+            background:#c79a1b;
+            color:white;
+            text-decoration:none;
+            border-radius:50px;
+            transition:0.3s;
+            font-weight:600;
+        }
+
+        .btn:hover{
+            transform:translateY(-5px);
+            box-shadow:0 10px 25px rgba(199,154,27,0.3);
+        }
+
+        section{
+            padding:120px 8%;
+        }
+
+        /* ABOUT */
+
+        .section-title{
+            text-align:center;
+            margin-bottom:70px;
+        }
+
+        .section-title h2{
+            font-size:3rem;
+            margin-bottom:20px;
+            color:#c79a1b;
+            font-family:'Cinzel', serif;
+        }
+
+        .section-title p{
+            max-width:800px;
+            margin:auto;
+            line-height:1.9;
+            color:#d0d0d0;
+        }
+
+        /* FRASES */
+
+        .phrase-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:25px;
+            margin-top:60px;
+        }
+
+        .phrase-card{
+            position:relative;
+            overflow:hidden;
+            border-radius:25px;
+        }
+
+        .phrase-card img{
+            width:100%;
+            height:420px;
+            object-fit:cover;
+            filter:brightness(0.7);
+        }
+
+        .phrase-text{
+            position:absolute;
+            bottom:30px;
+            left:25px;
+            font-size:1.8rem;
+            font-family:'Cinzel', serif;
+            max-width:250px;
+        }
+
+        /* VIDEO */
+
+        .promo-video{
+            background:#0d0d0d;
+        }
+
+        .video-container{
+            width:100%;
+            overflow:hidden;
+            border-radius:30px;
+            border:1px solid rgba(255,255,255,0.08);
+            margin-top:50px;
+        }
+
+        .video-container video{
+            width:100%;
+            display:block;
+        }
+
+        /* HIGIENE */
+
+        .safety-section{
+            background:#111;
+            border-radius:30px;
+            padding:60px;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:40px;
+            align-items:center;
+            border:1px solid rgba(255,255,255,0.08);
+        }
+
+        .safety-section img{
+            width:100%;
+            border-radius:25px;
+            height:400px;
+            object-fit:cover;
+        }
+
+        .safety-content h2{
+            font-size:2.7rem;
+            margin-bottom:20px;
+            font-family:'Cinzel', serif;
+            color:#c79a1b;
+        }
+
+        .safety-content p{
+            color:#cfcfcf;
+            line-height:1.9;
+            margin-bottom:20px;
+        }
+
+        /* CERTIFICADOS */
+
+        .certificates{
+            background:#0d0d0d;
+        }
+
+        .certificate-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:30px;
+            margin-top:60px;
+        }
+
+        .certificate-card{
+            background:#151515;
+            padding:40px;
+            border-radius:25px;
+            border:1px solid rgba(255,255,255,0.06);
+            text-align:center;
+            transition:0.3s;
+        }
+
+        .certificate-card:hover{
+            transform:translateY(-8px);
+            border-color:#c79a1b;
+        }
+
+        .certificate-card h3{
+            color:#c79a1b;
+            margin-bottom:15px;
+        }
+
+        .certificate-card p{
+            color:#c9c9c9;
+            line-height:1.8;
+        }
+
+        /* FOOTER LINKS */
+
+        .footer-links-section{
+            background:#111;
+            padding:80px 8%;
+        }
+
+        .footer-links h3{
+            color:#c79a1b;
+            margin-bottom:20px;
+            font-size:2rem;
+            font-family:'Cinzel', serif;
+        }
+
+        .footer-links ul{
+            list-style:none;
+        }
+
+        .footer-links a{
+            text-decoration:none;
+            color:#d4d4d4;
+            transition:0.3s;
+            line-height:2;
+        }
+
+        .footer-links a:hover{
+            color:#c79a1b;
+        }
+
+        @media(max-width:900px){
+
+            .hero-content h1{
+                font-size:3.5rem;
+            }
+
+            .nav-links{
+                display:none;
+            }
+
+        }
+
+        @media(max-width:600px){
+
+            .hero-content h1{
+                font-size:2.7rem;
+            }
+
+            .section-title h2{
+                font-size:2.3rem;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <nav>
+
+<div class="logo">
+S33N Angel
+</div>
+            <ul class="nav-links">
+
+                <li><a href="perfiles.html">Perfiles</a></li>
+
+                <li><a href="galeria.html">Galería</a></li>
+
+                <li><a href="cotizaciones.html">Cotizaciones</a></li>                
+                <li><a href="micuenta.html">Mi Cuenta</a></li>
+
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Encuentra tu <span>próximo tatuaje</span>
+            </h1>
+
+            <p>
+                S33N Angel es una plataforma diseñada para ayudarte a descubrir
+                tatuadores y estudios especializados según el estilo que buscas.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section>
+
+        <div class="section-title">
+
+            <h2>¿Qué es S33N Angel?</h2>
+
+            <p>
+                S33N Angel nació con la idea de crear una plataforma donde las
+                personas puedan encontrar tatuadores y estudios profesionales
+                según el estilo de tatuaje que buscan.
+            </p>
+
+        </div>
+
+        <div class="phrase-container">
+
+            <div class="phrase-card">
+
+                <img src="https://images.unsplash.com/photo-1590246814883-57f8d6e4d66f?q=80&w=987&auto=format&fit=crop">
+
+                <div class="phrase-text">
+                    Tu tinta también cuenta tu historia.
+                </div>
+
+            </div>
+
+            <div class="phrase-card">
+
+                <img src="https://images.unsplash.com/photo-1543248939-4296e1fea89b?q=80&w=987&auto=format&fit=crop">
+
+                <div class="phrase-text">
+                    Encuentra artistas que entiendan tu visión.
+                </div>
+
+            </div>
+
+            <div class="phrase-card">
+
+                <img src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?q=80&w=987&auto=format&fit=crop">
+
+                <div class="phrase-text">
+                    Más que tatuajes, identidad.
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VIDEO -->
+
+    <section class="promo-video">
+
+        <div class="section-title">
+
+            <h2>Conócenos</h2>
+
+            <p>
+                Descubre la experiencia S33N Angel y encuentra artistas
+                que conecten con tu estilo e identidad.
+            </p>
+
+        </div>
+
+        <div class="video-container">
+
+            <video autoplay muted loop controls>
+
+                <source src="promo.mp4" type="video/mp4">
+
+            </video>
+
+        </div>
+
+    </section>
+
+    <!-- HIGIENE -->
+
+    <section>
+
+        <div class="safety-section">
+
+            <div>
+
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=987&auto=format&fit=crop">
+
+            </div>
+
+            <div class="safety-content">
+
+                <h2>Higiene y Seguridad</h2>
+
+                <p>
+                    En S33N Angel promovemos únicamente estudios y tatuadores
+                    certificados que cumplen con medidas de higiene y seguridad.
+                </p>
+
+                <p>
+                    Todos los artistas registrados trabajan con materiales
+                    esterilizados, agujas seguras y productos de calidad profesional.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CERTIFICADOS -->
+
+    <section class="certificates">
+
+        <div class="section-title">
+
+            <h2>Certificados de Calidad</h2>
+
+            <p>
+                Todos los estudios y artistas presentes en la plataforma cuentan
+                con estándares de higiene y prácticas responsables.
+            </p>
+
+        </div>
+
+        <div class="certificate-grid">
+
+            <div class="certificate-card">
+
+                <h3>Certificación Sanitaria</h3>
+
+                <p>
+                    Estudios registrados y aprobados bajo normas básicas de salud.
+                </p>
+
+            </div>
+
+            <div class="certificate-card">
+
+                <h3>Material Profesional</h3>
+
+                <p>
+                    Uso de tintas, agujas y herramientas profesionales.
+                </p>
+
+            </div>
+
+            <div class="certificate-card">
+
+                <h3>Artistas Verificados</h3>
+
+                <p>
+                    Perfiles revisados para ofrecer mayor confianza.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CUIDADOS -->
+
+    <section class="footer-links-section">
+
+        <div class="footer-links">
+
+            <h3>Cuidados del tatuaje</h3>
+
+            <ul>
+
+                <li>
+
+                    <a href="cuidados.html">
+                        Recomendaciones antes y después del tatuaje
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

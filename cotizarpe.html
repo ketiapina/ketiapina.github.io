@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pedro Álvarez | S33N AngeL</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0b0b0b;
+font-family:'Poppins',sans-serif;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+background:#111;
+border-bottom:1px solid rgba(255,255,255,.08);
+padding:20px 8%;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:2rem;
+color:#c79a1b;
+}
+
+.hero{
+
+padding:80px 8%;
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:50px;
+
+align-items:center;
+
+}
+
+.foto-principal{
+
+width:100%;
+height:600px;
+
+border-radius:30px;
+
+overflow:hidden;
+
+border:2px solid #c79a1b;
+
+box-shadow:0 0 40px rgba(199,154,27,.25);
+
+}
+
+.foto-principal img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+.info h1{
+
+font-family:'Cinzel',serif;
+
+font-size:4rem;
+
+color:#c79a1b;
+
+margin-bottom:20px;
+
+}
+
+.info p{
+
+line-height:1.9;
+
+color:#d0d0d0;
+
+margin-bottom:20px;
+
+}
+
+.badges{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:15px;
+
+margin:25px 0;
+
+}
+
+.badge{
+
+background:#171717;
+
+padding:12px 20px;
+
+border-radius:30px;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.stats{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+
+margin-top:35px;
+
+}
+
+.stat{
+
+background:#151515;
+
+padding:25px;
+
+border-radius:20px;
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,.06);
+
+}
+
+.stat h2{
+
+color:#c79a1b;
+
+font-size:2rem;
+
+margin-bottom:10px;
+
+}
+
+.galeria{
+
+padding:0 8% 100px;
+
+}
+
+.titulo{
+
+text-align:center;
+
+font-family:'Cinzel',serif;
+
+font-size:3rem;
+
+color:#c79a1b;
+
+margin-bottom:50px;
+
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.grid img{
+
+width:100%;
+
+height:320px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,.08);
+
+transition:.3s;
+
+}
+
+.grid img:hover{
+
+transform:translateY(-8px);
+
+}
+
+.botones{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+margin-top:60px;
+
+}
+
+.btn{
+
+text-decoration:none;
+
+padding:15px 35px;
+
+border-radius:50px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.btn-cotizar{
+
+background:#c79a1b;
+
+color:white;
+
+}
+
+.btn-cambiar{
+
+background:#222;
+
+color:white;
+
+}
+
+.btn:hover{
+
+transform:translateY(-4px);
+
+}
+
+.decoracion{
+
+position:fixed;
+
+width:350px;
+
+height:350px;
+
+background:rgba(199,154,27,.08);
+
+border-radius:50%;
+
+filter:blur(80px);
+
+z-index:-1;
+
+}
+
+.d1{
+top:-100px;
+left:-100px;
+}
+
+.d2{
+bottom:-100px;
+right:-100px;
+}
+
+@media(max-width:900px){
+
+.hero{
+
+grid-template-columns:1fr;
+
+}
+
+.info h1{
+
+font-size:3rem;
+
+}
+
+.stats{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="decoracion d1"></div>
+<div class="decoracion d2"></div>
+
+<header>
+
+<nav>
+
+<div class="logo">
+S33N AngeL
+</div>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="foto-principal">
+
+<img src="img/pedro.jpeg" alt="Pedro Álvarez">
+
+</div>
+
+<div class="info">
+
+<h1>Pedro Álvarez</h1>
+
+<p>
+
+Especialista en Blackwork, Realismo y proyectos de gran formato.
+Su enfoque artístico combina precisión técnica con diseños
+personalizados para cada cliente.
+
+</p>
+
+<p>
+
+"Un tatuaje no es solamente tinta.
+Es una historia que merece ser llevada para siempre."
+
+</p>
+
+<div class="badges">
+
+<div class="badge">🖤 Blackwork</div>
+
+<div class="badge">🎨 Realismo</div>
+
+<div class="badge">🏆 Artista Verificado</div>
+
+<div class="badge">🧼 Certificado en Higiene</div>
+
+</div>
+
+<p><strong>📍 Ubicación:</strong> Avenida Eugenio Garza Sada #2415, Colonia Roma,C.P. 64700. </p>
+
+<p><strong>📞 Contacto:</strong> 644-666-0000</p>
+
+<p><strong>⏳ Experiencia:</strong> 12 años</p>
+
+<div class="stats">
+
+<div class="stat">
+
+<h2>500+</h2>
+
+<p>Tatuajes realizados</p>
+
+</div>
+
+<div class="stat">
+
+<h2>12</h2>
+
+<p>Años de experiencia</p>
+
+</div>
+
+<div class="stat">
+
+<h2>4.9★</h2>
+
+<p>Valoración</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<div class="botones">
+
+<a href="solicitar.html" class="btn btn-cotizar">
+Cotizar
+</a>
+
+<a href="cotizaciones.html" class="btn btn-cambiar">
+Cambiar tatuador
+</a>
+
+</div>
+
+</body>
+
+</html>

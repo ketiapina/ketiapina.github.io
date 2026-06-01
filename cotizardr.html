@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dr. Lakra | S33N AngeL</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0b0b0b;
+font-family:'Poppins',sans-serif;
+color:white;
+}
+
+header{
+background:#111;
+padding:20px 8%;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:2rem;
+color:#c79a1b;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#c79a1b;
+}
+
+.hero{
+
+width:90%;
+max-width:1200px;
+
+margin:60px auto;
+
+display:grid;
+
+grid-template-columns:420px 1fr;
+
+gap:40px;
+
+}
+
+.foto{
+
+background:#151515;
+
+border-radius:25px;
+
+overflow:hidden;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:0 0 30px rgba(0,0,0,.4);
+
+}
+
+.foto img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+.info{
+
+background:#151515;
+
+padding:40px;
+
+border-radius:25px;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:0 0 30px rgba(0,0,0,.4);
+
+}
+
+.nombre{
+
+font-family:'Cinzel',serif;
+
+font-size:3rem;
+
+color:#c79a1b;
+
+margin-bottom:10px;
+
+}
+
+.frase{
+
+font-style:italic;
+
+color:#d7d7d7;
+
+margin-bottom:30px;
+
+}
+
+.tarjeta{
+
+background:#1d1d1d;
+
+padding:15px;
+
+border-radius:15px;
+
+margin-bottom:15px;
+
+border-left:4px solid #c79a1b;
+
+}
+
+.tarjeta strong{
+
+color:#c79a1b;
+
+}
+
+.descripcion{
+
+margin-top:25px;
+
+line-height:1.9;
+
+color:#d0d0d0;
+
+}
+
+.botones{
+
+margin-top:35px;
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:14px 30px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.cotizar{
+
+background:#c79a1b;
+
+color:white;
+
+}
+
+.cambiar{
+
+background:#2a2a2a;
+
+color:white;
+
+}
+
+.btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+footer{
+
+margin-top:60px;
+
+background:#111;
+
+padding:30px;
+
+text-align:center;
+
+color:#888;
+
+}
+
+@media(max-width:900px){
+
+.hero{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+S33N AngeL
+</div>
+
+<ul class="nav-links">
+
+<li><a href="perfiles.html">Perfiles</a></li>
+<li><a href="galeria.html">Galería</a></li>
+<li><a href="cotizaciones.html">Cotizaciones</a></li>
+<li><a href="micuenta.html">Mi Cuenta</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="foto">
+
+<img src="img/lakra.jpeg" alt="Dr. Lakra">
+
+</div>
+
+<div class="info">
+
+<h1 class="nombre">
+Dr. Lakra
+</h1>
+
+<p class="frase">
+"El tatuaje es una extensión del arte."
+</p>
+
+<div class="dato">
+🖤 Especialidad: Blackwork, Dark Art y Cybersigilism.
+</div>
+
+<div class="dato">
+📍 Ubicación: Calle Justo Sierra #2150, Colonia Ladrón de Guevara, C.P. 44600.
+</div>
+
+<div class="dato">
+⭐ Experiencia: Más de 10 años en la industria.
+</div>
+
+<div class="dato">
+📞 Contacto: +52 564 445 5849
+</div>
+
+<p class="descripcion">
+
+Dr. Lakra es conocido por fusionar influencias del arte
+popular, la ilustración y el tatuaje contemporáneo.
+Su trabajo destaca por reinterpretar imágenes clásicas
+y convertirlas en piezas únicas llenas de personalidad.
+
+</p>
+
+<div class="botones">
+
+<a href="solicitar.html" class="btn cotizar">
+Cotizar
+</a>
+
+<a href="cotizaciones.html" class="btn cambiar">
+Cambiar tatuador
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+S33N AngeL © 2026
+
+</footer>
+
+</body>
+</html>

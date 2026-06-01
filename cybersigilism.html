@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cybersigilism | S33N AngeL</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:white;
+font-family:'Poppins',sans-serif;
+color:black;
+}
+
+header{
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #ddd;
+}
+
+.logo{
+font-family:'UnifrakturCook',cursive;
+font-size:2.3rem;
+}
+
+.back-btn{
+text-decoration:none;
+background:black;
+color:white;
+padding:12px 24px;
+border-radius:30px;
+transition:.3s;
+}
+
+.back-btn:hover{
+transform:translateY(-3px);
+}
+
+.hero{
+text-align:center;
+padding:50px 8%;
+}
+
+.hero h1{
+font-family:'UnifrakturCook',cursive;
+font-size:5.5rem;
+font-weight:normal;
+}
+
+/* COLLAGE DIFERENTE */
+
+.collage{
+
+padding:30px 8% 80px;
+
+display:grid;
+
+grid-template-columns:
+1.3fr
+0.8fr
+1fr
+1.2fr;
+
+grid-auto-rows:180px;
+
+gap:15px;
+
+}
+
+.collage img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:10px;
+transition:.3s;
+
+}
+
+.collage img:hover{
+
+transform:scale(1.03);
+
+}
+
+.xl{
+grid-column:span 2;
+grid-row:span 3;
+}
+
+.tall{
+grid-row:span 2;
+}
+
+.long{
+grid-column:span 2;
+}
+
+.huge{
+grid-column:span 3;
+grid-row:span 2;
+}
+
+.small{
+grid-row:span 1;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:3.8rem;
+}
+
+.collage{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+S33N AngeL
+</div>
+
+<a href="galeria.html" class="back-btn">
+← Galería
+</a>
+
+</header>
+
+<section class="hero">
+
+<h1>Cybersigilism</h1>
+
+</section>
+
+<section class="collage">
+
+<img src="img/cybersigilism1.jpeg" class="xl">
+
+<img src="img/cybersigilism2.jpeg">
+
+<img src="img/cybersigilism3.jpeg" class="tall">
+
+<img src="img/cybersigilism4.jpeg">
+
+<img src="img/cybersigilism5.jpeg" class="long">
+
+<img src="img/cybersigilism6.jpeg">
+
+<img src="img/cybersigilism7.jpeg">
+
+<img src="img/cybersigilism8.jpeg" class="huge">
+
+<img src="img/cybersigilism9.jpeg">
+
+<img src="img/cybersigilism10.jpeg">
+
+<img src="img/cybersigilism11.jpeg" class="tall">
+
+</section>
+
+</body>
+
+</html>

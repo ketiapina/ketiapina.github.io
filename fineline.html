@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fine Line | S33N AngeL</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:white;
+font-family:'Poppins',sans-serif;
+color:black;
+}
+
+header{
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #ddd;
+}
+
+.logo{
+font-family:'UnifrakturCook',cursive;
+font-size:2.3rem;
+color:black;
+}
+
+.back-btn{
+text-decoration:none;
+color:white;
+background:black;
+padding:12px 24px;
+border-radius:30px;
+transition:.3s;
+}
+
+.back-btn:hover{
+transform:translateY(-3px);
+}
+
+.hero{
+text-align:center;
+padding:50px 8%;
+}
+
+.hero h1{
+font-family:'UnifrakturCook',cursive;
+font-size:6rem;
+font-weight:normal;
+color:black;
+}
+
+.collage{
+
+padding:30px 8% 80px;
+
+display:grid;
+
+grid-template-columns:
+repeat(4,1fr);
+
+grid-auto-rows:220px;
+
+gap:15px;
+
+}
+
+.collage img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:10px;
+
+transition:.3s;
+
+}
+
+.collage img:hover{
+
+transform:scale(1.03);
+
+}
+
+.big{
+grid-column:span 2;
+grid-row:span 2;
+}
+
+.tall{
+grid-row:span 2;
+}
+
+.wide{
+grid-column:span 2;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.collage{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+S33N AngeL
+</div>
+
+<a href="galeria.html" class="back-btn">
+← Galería
+</a>
+
+</header>
+
+<section class="hero">
+
+<h1>Fine Line</h1>
+
+</section>
+
+<section class="collage">
+
+<img src="img/fineline1.jpeg" class="big">
+
+<img src="img/fineline2.jpeg">
+
+<img src="img/fineline3.jpeg" class="tall">
+
+<img src="img/fineline4.jpeg">
+
+<img src="img/fineline5.jpeg">
+
+<img src="img/fineline6.jpeg" class="wide">
+
+<img src="img/fineline7.jpeg">
+
+<img src="img/fineline8.jpeg">
+
+
+</section>
+
+</body>
+
+</html>
